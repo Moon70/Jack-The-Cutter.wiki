@@ -10,3 +10,8 @@
 
 [[Cutting Machine Head|Cutting-Machine-Head]]
 
+**Tools:**
+
+[[Auto cut|Tools-Auto-cut]]
+
+[[Create CUE sheet|Tools-Create-CUE-sheet]]

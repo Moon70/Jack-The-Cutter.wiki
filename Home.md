@@ -61,6 +61,12 @@ The menu ist quite self-explanatory:
 
 
 
+#### Tools menu
+
+[ Auto cut](Tools-Auto-cut)
+
+
+
 #### Buttons
 
 ![](Button_playCursor.png)**Play from cursor:** Plays the audio file from cursor position.
@@ -125,7 +131,9 @@ Context menu:
 
 ![](EditEndPos.png)**edit end position:** Zoom to the end position of the section. Move mouse pointer to the section mark in the zoom view, and drag it to adjust it´s position.
 
-![](DeleteSection.png)**remove:** Deletes this section. Only a section point gets deleted, the original media file remains unchanged.
+![](DeleteLeftCutpoint.png)**delete left cutpoint:** Deletes this section by deleting it´s left cut point. Therefore, this section gets added to the lefthand section. Only a section point gets deleted, the original media file remains unchanged.
+
+![](DeleteRightCutpoint.png)**delete right cutpoint:** Deletes this section by deleting it´s right cut point. Therefore, this section gets added to the righthand section. Only a section point gets deleted, the original media file remains unchanged.
 
 
 
