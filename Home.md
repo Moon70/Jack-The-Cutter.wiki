@@ -65,6 +65,8 @@ The menu ist quite self-explanatory:
 
 [ Auto cut](Tools-Auto-cut)
 
+[ Create CUE sheet](Tools-Create-CUE-sheet)
+
 
 
 #### Buttons
@@ -77,9 +79,13 @@ The menu ist quite self-explanatory:
 
 ![](Button_stop.png)**Stop:** Stops the playback.
 
-![](Button_previousSection.png)**goto previous section:** Move cursor/playback to previous section.
+![](Button_previousSection.png)**goto previous section (Left Mouse Button):** Move cursor/playback to previous section.
 
-![](Button_nextSection.png)**goto next section:** Move cursor/playback to next section.
+![](Button_nextSection.png)**goto next section (Left Mouse Button):** Move cursor/playback to next section.
+
+![](Button_previousSection.png)**goto previous section (Right Mouse Button):** Move cursor to previous section. Select and zoom area of section start. Start playback one second before section start.
+
+![](Button_nextSection.png)**goto next section (Right Mouse Button):** Move cursor to next section. Select and zoom area of section start. Start playback one second before section start.
 
 ![](Button_zoomIn.png)**zoom in:** Zoom into the wave.
 
